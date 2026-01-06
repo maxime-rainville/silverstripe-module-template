@@ -1,0 +1,9 @@
+/vendor/
+/composer.lock
+/.graphql-generated/
+/public/_graphql/
+/public/_resources/
+/public/assets/
+/themes/
+/silverstripe-cache/
+/.env

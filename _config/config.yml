@@ -1,0 +1,6 @@
+---
+Name: archipro-module-template-config
+---
+
+ArchiPro\ModuleTemplate\Hello:
+  boom: Bonjour
